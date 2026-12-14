@@ -31,6 +31,11 @@ Predicting human flourishing from mental health indicators.
 **Web:** React, Node.js, Express
 **Data:** PostgreSQL, MongoDB, Redis, Supabase
 
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saranyapapatla23&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saranyapapatla23&layout=compact&theme=tokyonight)
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/saranya-papatla-22242a324/)
