@@ -11,7 +11,7 @@ A campus marketplace built with React, TypeScript, Vite and Supabase.
 - Image uploads through Supabase Storage
 - Admin moderation panel
 
-<!-- Add repository link and live demo link -->
+**Links:** [GitHub Repository](https://github.com/saranyapapatla23/Campus-MarketPlace-AI) | [Live Demo](https://campus-market-place-ai.vercel.app/)
 
 ### Smart Healthcare Appointment and Queue Management (in progress)
 A TypeScript monorepo with Express, MongoDB, Redis, React and Socket.IO.
