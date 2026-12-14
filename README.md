@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Saru
 
-<!--
-**saranyapapatla23/saranyapapatla23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Electronics and Communication Engineering undergraduate at IIIT Allahabad, looking for software engineering internships and entry-level SDE roles.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### CampusKart AI
+A campus marketplace built with React, TypeScript, Vite and Supabase.
+- Real-time messaging with presence and typing indicators
+- Row Level Security policies and PostgreSQL triggers
+- Image uploads through Supabase Storage
+- Admin moderation panel
+
+<!-- Add repository link and live demo link -->
+
+### Smart Healthcare Appointment and Queue Management (in progress)
+A TypeScript monorepo with Express, MongoDB, Redis, React and Socket.IO.
+- Layered repository, service and controller architecture
+- Token issuing and queue updates built on atomic MongoDB operations
+- Live queue updates over authenticated Socket.IO
+- JWT access tokens with HttpOnly refresh cookies and role-based access
+
+<!-- Add repository link -->
+
+### Human Flourishing Analysis (machine learning)
+Predicting human flourishing from mental health indicators.
+<!-- Add repository link, or delete this section if it is not public -->
+
+## Tech
+**Languages:** C++, JavaScript, TypeScript, SQL
+**Web:** React, Node.js, Express
+**Data:** PostgreSQL, MongoDB, Redis, Supabase
+
+## Contact
+<!-- Add LinkedIn, email, LeetCode profile -->
