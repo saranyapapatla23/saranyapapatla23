@@ -20,7 +20,7 @@ A TypeScript monorepo with Express, MongoDB, Redis, React and Socket.IO.
 - Live queue updates over authenticated Socket.IO
 - JWT access tokens with HttpOnly refresh cookies and role-based access
 
-<!-- Add repository link -->
+**GitHub Repository:** [Smart Healthcare Appointment & Queue Management](https://github.com/saranyapapatla23/Smart-Health-Care)
 
 ### Human Flourishing Analysis (machine learning)
 Predicting human flourishing from mental health indicators.
