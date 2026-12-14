@@ -32,4 +32,7 @@ Predicting human flourishing from mental health indicators.
 **Data:** PostgreSQL, MongoDB, Redis, Supabase
 
 ## Contact
-<!-- Add LinkedIn, email, LeetCode profile -->
+
+- [LinkedIn](https://www.linkedin.com/in/saranya-papatla-22242a324/)
+- [LeetCode](https://leetcode.com/u/Saranyapapatla_06/)
+- [GitHub](https://github.com/saranyapapatla23)
